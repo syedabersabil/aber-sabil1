@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical Applications</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            padding: 40px 70px 20px;
+            border-bottom: 1px solid #eaeaea;
+        }
+        .title {
+            font-size: 40px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            padding: 40px 70px;
+        }
+        .strategies-section {
+            display: flex;
+            margin-bottom: 40px;
+            flex-grow: 1;
+        }
+        .strategies-column {
+            flex: 1;
+            padding: 0 15px;
+        }
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: #3498db;
+            display: flex;
+            align-items: center;
+        }
+        .section-title i {
+            margin-right: 15px;
+        }
+        .strategy-card {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+            height: calc(100% - 45px);
+            display: flex;
+            flex-direction: column;
+        }
+        .strategy-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+        }
+        .strategy-title i {
+            margin-right: 12px;
+            color: #3498db;
+        }
+        .strategy-content {
+            font-size: 20px;
+            line-height: 1.5;
+        }
+        .highlight {
+            font-weight: 600;
+            color: #e74c3c;
+        }
+        .takeaways-section {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 30px;
+            border-left: 4px solid #3498db;
+        }
+        .takeaways-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+        }
+        .takeaways-title i {
+            margin-right: 15px;
+            color: #3498db;
+        }
+        .takeaways-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+        .takeaway-item {
+            flex: 1;
+            padding: 0 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .takeaway-item i {
+            color: #e74c3c;
+            margin-right: 15px;
+            margin-top: 3px;
+        }
+        .takeaway-text {
+            font-size: 20px;
+            line-height: 1.5;
+        }
+        .quote {
+            font-style: italic;
+            color: #555;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 22px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="header">
+            <h1 class="title">Practical Applications</h1>
+        </div>
+        <div class="content">
+            <div class="strategies-section">
+                <div class="strategies-column">
+                    <h2 class="section-title">
+                        <i class="material-icons">psychology</i>
+                        Managing Ego
+                    </h2>
+                    <div class="strategy-card">
+                        <h3 class="strategy-title">
+                            <i class="material-icons">self_improvement</i>
+                            Practice Self-Awareness
+                        </h3>
+                        <p class="strategy-content">
+                            Regularly <span class="highlight">question your assumptions</span> and beliefs. Seek feedback from others who will tell you the truth.
+                        </p>
+                    </div>
+                </div>
+                <div class="strategies-column">
+                    <h2 class="section-title">
+                        <i class="material-icons">build_circle</i>
+                        Daily Strategies
+                    </h2>
+                    <div class="strategy-card">
+                        <h3 class="strategy-title">
+                            <i class="material-icons">work</i>
+                            Focus on the Work
+                        </h3>
+                        <p class="strategy-content">
+                            Dedicate yourself to <span class="highlight">the process</span>, not the rewards. Let your achievements speak for themselves.
+                        </p>
+                    </div>
+                </div>
+                <div class="strategies-column">
+                    <h2 class="section-title">
+                        <i class="material-icons">lightbulb</i>
+                        Mindset Shifts
+                    </h2>
+                    <div class="strategy-card">
+                        <h3 class="strategy-title">
+                            <i class="material-icons">school</i>
+                            Stay a Student
+                        </h3>
+                        <p class="strategy-content">
+                            Embrace the <span class="highlight">beginner's mind</span>. Always be learning, regardless of your level of success.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="takeaways-section">
+                <h2 class="takeaways-title">
+                    <i class="material-icons">stars</i>
+                    Key Takeaways
+                </h2>
+                <div class="takeaways-grid">
+                    <div class="takeaway-item">
+                        <i class="material-icons">check_circle</i>
+                        <p class="takeaway-text">
+                            <span class="highlight">Humility</span> in our aspirations
+                        </p>
+                    </div>
+                    <div class="takeaway-item">
+                        <i class="material-icons">check_circle</i>
+                        <p class="takeaway-text">
+                            <span class="highlight">Graciousness</span> in our success
+                        </p>
+                    </div>
+                    <div class="takeaway-item">
+                        <i class="material-icons">check_circle</i>
+                        <p class="takeaway-text">
+                            <span class="highlight">Resilience</span> in our failures
+                        </p>
+                    </div>
+                </div>
+                <p class="quote">
+                    "Ego is the enemy of what you want and of what you have: of mastering a craft, of creative insight, of working well with others."
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
